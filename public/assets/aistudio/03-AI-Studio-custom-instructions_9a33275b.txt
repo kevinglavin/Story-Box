@@ -1,0 +1,7 @@
+Develop the supplied FYiT Story Box as a mobile-first web prototype for iPhone, Android and desktop browsers. Use its existing HTML, CSS, JavaScript, canvas artwork and native form controls as the starting point. Keep the downloadable preview usable offline. Z is the animated FYiT guide. This prototype uses local animation and fictional practice responses.
+
+Preserve the matching keyhole, visible key insertion and 380-degree counterclockwise turn. After the doors open, Z strolls in and tries three levers. The first rings a bell, the second gives Z a comic jolt and the third reveals the writing desk. Keep drag-to-rotate, tilt and Reset view. To reach Role Models, learners return outside, turn the box and select its nameplate.
+
+Preserve all fields, limits, tab drafts, keyboard controls, mute, skip and reduced motion. Keep writing legible and comfortable with the phone keyboard open. Use the Create Your Why palette and learner-facing text free of em dashes.
+
+Provide a working browser preview for Kevin’s review. Summarize what changed and which interactions you actually tested. Publication requires Kevin’s approval.

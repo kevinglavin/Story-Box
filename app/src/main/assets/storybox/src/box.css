@@ -1,0 +1,142 @@
+:root {
+  color-scheme:dark;
+  --cyw-blue:#005677;
+  --cyw-sky:#68A2B9;
+  --cyw-gold:#FFB548;
+  --cyw-teal:#44797B;
+  --cyw-red:#CF3339;
+  --cyw-orange:#FF6C37;
+  --cyw-charcoal:#1D252C;
+  --ivory:#f6f1dd; --gold:#ffcf7c; --sky:#8bc7d2; --ink:#1D252C;
+  font:100%/1.45 "Segoe UI", system-ui, sans-serif; background:#071418; color:var(--ivory);
+}
+* {box-sizing:border-box} body {margin:0}
+[hidden] {display:none!important}
+button,input,textarea,summary {font:inherit}
+button,summary,input[type=checkbox] {touch-action:manipulation;cursor:pointer}
+button {color:inherit} button:focus-visible,summary:focus-visible,textarea:focus-visible,input:focus-visible {
+  outline:3px solid #a2e4eb;outline-offset:3px
+}
+.studio {display:grid;min-height:100svh;align-items:center;justify-content:center;
+  grid-template-columns:minmax(245px,365px) minmax(310px,438px);gap:clamp(32px,7vw,110px);padding:20px 5vw;
+  background:radial-gradient(ellipse at 73% 48%,#21454a80,transparent 53%),radial-gradient(ellipse at 21% 33%,#1c333c99,transparent 61%),#071519}
+.introduction {align-self:center;margin-bottom:3rem}
+.identity,.wordmark {display:flex;align-items:center;gap:12px}
+.identity {margin:0 0 clamp(40px,10vh,90px)}
+.identity b,.wordmark b {font:700 31px/1 Georgia,serif;letter-spacing:-.085em;color:#c9edf0}
+.identity span,.wordmark span {border-left:1px solid #567176;padding-left:12px;font-size:.84rem;line-height:1.24;color:#cfddda}
+.overline,.inscription {margin:0;text-transform:uppercase;font-weight:650;letter-spacing:.14em;font-size:.69rem;color:#9bcad0}
+.introduction h1 {font:400 clamp(3.3rem,6.3vw,6.25rem)/.95 Baskervville,Georgia,serif;letter-spacing:-.064em;margin:.38em 0 .24em}
+h1 em,h2 em {font-weight:400;color:var(--cyw-gold)}
+.deck {max-width:27ch;margin:1.15rem 0 0;color:#d0dddc;font-size:1.09rem}
+.review-note {margin:2.4rem 0 0;padding-top:.8rem;max-width:30ch;border-top:1px solid #496063;color:#abc0c0;font-size:.85rem}
+#device {position:relative;isolation:isolate;display:flex;flex-direction:column;height:min(865px,calc(100dvh - 40px));min-height:520px;
+  background:#0a191d;border:6px solid #33464a;border-radius:36px;overflow:hidden;box-shadow:0 0 0 1px #71808066,0 32px 90px #0008}
+.device-head {position:relative;z-index:4;flex:none;display:flex;align-items:center;justify-content:space-between;padding:4px 15px 4px 19px;background:#0b1a1eee;border-bottom:1px solid #365156}
+.wordmark b {font-size:23px}.wordmark span {font-size:.8rem}
+#reset-view {margin-left:auto;margin-right:9px;min-height:44px;padding:0 8px;border:0;border-radius:5px;
+  background:transparent;color:#e0d7b9;font-weight:600;font-size:.8rem;white-space:nowrap}
+#reset-view span {font-size:1.2rem;vertical-align:middle}
+#reset-view:hover {background:#203639}
+.rotate-hint {margin:8px 0 0;font-size:.78rem;color:#c9d8d6}
+.settings summary,.scene-button,.soft {min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:6px;font-weight:600;font-size:.85rem}
+.settings summary {list-style:none;color:#d3e2df;padding:3px 4px}.settings summary::-webkit-details-marker {display:none}
+.gear {font-size:1.35rem;color:#93bfc4}
+.choices {position:absolute;z-index:5;right:7px;top:100%;width:min(245px,calc(100% - 14px));padding:9px 14px 12px;background:#142a30;border:1px solid #557277;border-radius:0 0 12px 12px;box-shadow:0 8px 25px #0008}
+.choices label {display:flex;align-items:center;gap:9px;min-height:43px}.choices input {width:19px;height:19px;accent-color:var(--cyw-gold)}
+.choices p {margin:-3px 0 5px 28px;font-size:.78rem;color:#bcd1d1}
+#stage {position:relative;flex:1;min-height:0;container-type:size;background:#0b191e;overflow:hidden}
+#world {position:absolute;inset:0;width:100%;height:100%;display:block}
+#outside-title {position:absolute;left:4%;right:4%;top:6%;text-align:center;pointer-events:none;text-shadow:0 2px 12px #020c14}
+#outside-title h2 {margin:.15em 0 0;font:400 clamp(2.2rem,10cqw,3.3rem)/1.02 Baskervville,Georgia,serif;letter-spacing:-.055em}
+#key-button {position:absolute;z-index:2;left:50%;top:50%;transform:translate(-50%,-50%);width:max(62px,18%);height:max(54px,9%);padding:0;border:0;background:transparent;border-radius:50%;cursor:pointer;-webkit-tap-highlight-color:transparent}
+#key-button:hover,#key-button:focus-visible {box-shadow:0 0 16px 2px #ffce793e;background:radial-gradient(ellipse,#ffbd5720,transparent 70%)}
+#enter-controls,#face-controls {position:absolute;bottom:3%;left:10%;right:10%;text-align:center}
+#face-controls {min-height:90px}
+#face-hint {max-width:28ch;margin:12px auto 0;font-size:.94rem;line-height:1.35;color:#d7e6e5}
+#face-link {position:absolute;left:50%;top:56%;min-height:44px;max-width:65%;padding:6px 15px;
+  transform:translate(-50%,-50%);white-space:nowrap;border:1px solid #d4ad69;border-radius:4px;
+  background:linear-gradient(145deg,#28444b,#102630);box-shadow:0 2px 5px #061216a8,inset 0 0 0 2px #25353b;
+  color:#ffe4af;font:600 clamp(.85rem,3.7cqw,1.04rem)/1.2 Georgia,serif;letter-spacing:.01em}
+#face-link:hover {background:#34545a;border-color:#ffe3a1}
+#face-link.on-plaque {border:0;background:transparent;box-shadow:none;padding:0 3px;color:#ffdfa5;text-shadow:0 1px 2px #09191e}
+#face-link.on-plaque:hover {color:#fff1ce;text-decoration:underline;text-underline-offset:3px}
+#face-link,#key-button {touch-action:none}
+#stage:is([data-state=closed],[data-state=outside]) #world {touch-action:none;cursor:grab}
+#stage.dragging #world {cursor:grabbing}
+#world:focus-visible {outline:2px solid #9cccd9;outline-offset:-3px}
+.primary {display:flex;width:100%;align-items:center;justify-content:space-between;gap:8px;text-align:left;min-height:46px;border:1px solid #f8d8a2;border-radius:8px;font-size:.94rem;font-weight:700;padding:9px 15px}
+.gold {background:linear-gradient(105deg,#ffe3a4,var(--cyw-gold));color:var(--cyw-charcoal);box-shadow:0 3px 12px #0003}
+.gold:hover {filter:brightness(1.07)}
+.soft {background:transparent;border:0;color:#d4e3e0;text-underline-offset:3px;text-decoration:underline;padding:4px}
+#enter-controls .soft {text-shadow:0 1px 5px #000}
+.scene-button {padding:4px 15px;background:#10252bdf;border:1px solid #749295;border-radius:100px;color:#e3ece6}
+#skip {position:absolute;z-index:2;bottom:5%;left:50%;transform:translateX(-50%)}
+
+/* Living Archive Writing Room: leave a clear skylight above the desk and let room light breathe around its frosted frame */
+#interior {position:absolute;inset:0;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#68A2B966 transparent;
+  padding:clamp(108px,36cqh,282px) clamp(16px,7cqw,38px) max(28px,env(safe-area-inset-bottom));text-align:center;
+  scroll-padding-top:78px;scroll-padding-bottom:24px;transition:padding-top 240ms ease}
+#stage.writing-active #interior {padding-top:clamp(74px,24cqh,164px);padding-bottom:max(72px,env(safe-area-inset-bottom))}
+#stage.keyboard-open #interior {padding-top:clamp(54px,19cqh,104px);padding-bottom:24px;scroll-padding-top:58px}
+#stage:is([data-state=travel],[data-state=levers]) #interior {pointer-events:none;overflow:hidden;
+  transform:translateY(var(--dock-y,12px));opacity:var(--dock-light,0)}
+
+.writing-desk {position:relative;width:100%;max-width:364px;margin:0 auto;text-align:left;
+  padding:clamp(13px,4cqw,21px);border:1px solid rgba(255,181,72,.58);outline:1px solid rgba(104,162,185,.34);outline-offset:3px;
+  border-radius:6px 6px 14px 14px;
+  background:linear-gradient(148deg,rgba(14,42,53,.80),rgba(21,36,43,.86) 56%,rgba(23,41,46,.84));
+  backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px);
+  box-shadow:0 12px 32px rgba(2,10,14,.56),inset 0 1px 0 rgba(255,226,162,.24);
+  transition:border-color 220ms ease,box-shadow 220ms ease,background 220ms ease}
+#stage.writing-active .writing-desk {border-color:rgba(255,181,72,.78);
+  box-shadow:0 12px 32px rgba(2,10,14,.62),0 0 24px rgba(255,181,72,calc(.08 + var(--writing-glow,0) * .14)),inset 0 1px 0 rgba(255,226,162,.34)}
+.writing-desk::before,.writing-desk::after {content:"";position:absolute;top:7px;width:4px;height:4px;border-radius:50%;background:var(--cyw-gold)}
+.writing-desk::before {left:8px}.writing-desk::after {right:8px}
+.inscription {color:#e5c88e;font-size:.63rem;text-shadow:0 1px 4px rgba(4,12,16,.7)}
+.writing-desk h2 {font:400 clamp(1.62rem,6.8cqw,2.08rem)/1.06 Baskervville,Georgia,serif;margin:.16em 0 .45em;letter-spacing:-.041em;color:var(--ivory);text-shadow:0 1px 6px rgba(4,12,16,.65)}
+.writing-desk h2:focus {outline:none}
+
+.field {position:relative;margin:0 0 11px;padding-left:0;transition:padding-left 160ms ease}
+.field:focus-within {padding-left:8px}
+.field:focus-within::before {content:"";position:absolute;left:0;top:3px;bottom:3px;width:3px;border-radius:2px;background:var(--cyw-gold)}
+.field label {display:block;margin:0 0 4px;color:#f3f5e8;font-size:.85rem;font-weight:600;text-shadow:0 1px 4px rgba(4,14,18,.75);transition:color 160ms ease}
+.field:focus-within label {color:#ffe6af}
+.field textarea,.field input {display:block;border:1.5px solid #c5be9d;border-radius:6px;min-width:0;width:100%;
+  font:16px/1.44 "Segoe UI",system-ui,sans-serif;min-height:46px;padding:8px 10px;resize:vertical;
+  color:var(--cyw-charcoal);background:#f7f3e3;color-scheme:light;caret-color:var(--cyw-blue);
+  box-shadow:inset 0 1px 2px rgba(29,37,44,.08)}
+.field textarea:focus,.field input:focus {border-color:var(--cyw-gold);background:#fbf8ec;outline:2px solid var(--cyw-sky);outline-offset:2px}
+.writing-desk .primary {font-size:.88rem;margin-top:4px}
+#save-note {font-size:.74rem;line-height:1.38;color:#d2e0da;margin:9px 0 0;text-shadow:0 1px 3px rgba(4,12,16,.6)}
+.prompt {margin:0 0 .7rem;color:#dfece4;font-size:.89rem;line-height:1.36;text-shadow:0 1px 3px rgba(4,12,16,.65)}
+#portraits {display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 14px}
+#portraits button {background:rgba(17,53,66,.86);color:#e4f1ee;border:1px solid #68A2B9;border-radius:6px;min-height:44px;padding:5px 10px;font-size:.81rem;font-weight:600}
+#portraits button[aria-current=page] {background:linear-gradient(120deg,#ffe0a0,var(--cyw-gold));color:var(--cyw-charcoal);border-color:#ffebb8}
+.sr {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+
+#stage.keyboard-open .writing-desk {padding:11px 14px}
+#stage.keyboard-open .writing-desk h2 {font-size:1.42rem;margin:.1em 0 .32em}
+#stage.keyboard-open .prompt {margin-bottom:.48rem;font-size:.83rem}
+#stage.keyboard-open #portraits {margin:6px 0 10px}
+#stage.keyboard-open .field {margin-bottom:9px}
+
+@media(max-width:720px){
+  .studio {display:block;min-height:100svh;padding:0}.introduction {display:none}
+  #device {max-width:520px;height:100dvh;min-height:300px;margin:0 auto;border:0;border-radius:0}
+  .device-head {padding-top:max(4px,env(safe-area-inset-top));padding-right:max(13px,env(safe-area-inset-right))}
+  #enter-controls,#face-controls {bottom:max(3%,env(safe-area-inset-bottom))}
+}
+@container(max-height:510px){
+  #outside-title {top:3%}#outside-title .overline {font-size:.57rem}#outside-title h2 {font-size:1.85rem}
+  #enter-controls,#face-controls {bottom:1%;left:15%;right:15%}#enter-controls .soft,#face-controls .soft {min-height:36px}
+  #face-controls {min-height:82px}#face-hint {margin-top:5px;font-size:.8rem}
+  #interior {padding-top:clamp(56px,18cqh,102px)}
+  #stage.writing-active #interior {padding-top:clamp(50px,17cqh,92px)}
+  .writing-desk {padding:11px 14px}
+  .writing-desk h2 {font-size:1.45rem;margin:.12em 0 .34em}
+}
+@media(prefers-reduced-motion:reduce){
+  #interior,.writing-desk,.field,.field label {transition:none}
+}
+@media(forced-colors:active){#key-button {border:2px solid ButtonText}.writing-desk,.choices {background:Canvas;backdrop-filter:none}}

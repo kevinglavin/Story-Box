@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer brass Story Box lock medallion inside 66dp safe zone (21..87) -->
+    <path
+        android:fillColor="#FFB548"
+        android:pathData="M54,23 A31,31 0 1,0 54,85 A31,31 0 1,0 54,23 Z M54,30 A24,24 0 1,1 54,78 A24,24 0 1,1 54,30 Z" />
+    <!-- Recessed teal-charcoal lock cylinder -->
+    <path
+        android:fillColor="#1D252C"
+        android:pathData="M54,31 A23,23 0 1,0 54,77 A23,23 0 1,0 54,31 Z" />
+    <!-- Inner brass lock ring -->
+    <path
+        android:fillColor="#44797B"
+        android:pathData="M54,35 A19,19 0 1,0 54,73 A19,19 0 1,0 54,35 Z" />
+    <!-- Stepped brass Story Box key silhouette -->
+    <path
+        android:fillColor="#FFB548"
+        android:pathData="M54,39 A9,9 0 1,0 54,57 A9,9 0 1,0 54,39 Z M49.5,54 L58.5,54 L58.5,69 L49.5,69 Z" />
+    <!-- Teal crystal jewel set in the key bow -->
+    <path
+        android:fillColor="#68A2B9"
+        android:pathData="M54,43 L58,48 L54,53 L50,48 Z" />
+    <!-- Top brass witness diamond -->
+    <path
+        android:fillColor="#FFF1CE"
+        android:pathData="M54,25.5 L56.5,28 L54,30.5 L51.5,28 Z" />
+</vector>

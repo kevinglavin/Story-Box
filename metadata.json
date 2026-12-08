@@ -1,0 +1,6 @@
+{
+  "name": "Story Box",
+  "description": "FYiT Story Box interactive prototype with living archive writing room, brass key unlock, Z lever sequence, and Role Models.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

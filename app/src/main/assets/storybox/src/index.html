@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <meta name="theme-color" content="#07171c">
+  <title>The Story Box | Finding Yourself in Transition</title>
+  <link rel="stylesheet" href="box.css">
+  <script defer src="core.js"></script>
+  <script defer src="z-character.js"></script>
+  <script defer src="box-levers.js"></script>
+  <script defer src="box-world.js"></script>
+  <script defer src="box-feedback.js"></script>
+  <script defer src="box-orbit.js"></script>
+  <script defer src="box.js"></script>
+</head>
+<body>
+  <main class="studio">
+    <aside class="introduction" aria-label="About this preview">
+      <div class="identity"><b>FYiT</b><span>Finding Yourself<br>in Transition</span></div>
+      <p class="overline">Career Construction Interview</p>
+      <h1>The <em>Story</em> Box</h1>
+      <p class="deck">A brass key opens a living room for your career story.</p>
+      <p class="review-note">Design preview. Try it with fictional entries.</p>
+    </aside>
+    <section id="device" aria-label="The Story Box interactive preview">
+      <header class="device-head">
+        <div class="wordmark"><b>FYiT</b><span>Story Box</span></div>
+        <button id="reset-view" type="button"><span aria-hidden="true">↶</span> Reset view</button>
+        <details class="settings">
+          <summary id="prefs"><span class="gear" aria-hidden="true">☷</span> Settings</summary>
+          <div class="choices">
+            <label><input type="checkbox" id="sound" checked> Sound effects</label>
+            <label><input type="checkbox" id="haptics" checked aria-describedby="haptic-note"> Key vibration</label>
+            <p id="haptic-note" hidden></p>
+            <label><input type="checkbox" id="motion"> Reduce motion</label>
+            <p id="motion-note" hidden>Set by your device.</p>
+            <button type="button" id="replay-levers" class="soft" hidden>Replay Z’s levers</button>
+          </div>
+        </details>
+      </header>
+      <section id="stage" data-state="closed" data-progress="0" aria-label="Entrance to the Story Box">
+        <canvas id="world" tabindex="0" role="group" aria-label="Rotate the Story Box" aria-describedby="orbit-help" aria-keyshortcuts="ArrowLeft ArrowRight ArrowUp ArrowDown Home"></canvas>
+        <span id="orbit-help" class="sr">Drag to turn or tilt the box. Use the arrow keys to rotate, or Home to reset the view.</span>
+        <div id="outside-title">
+          <p class="overline">Career Construction Interview</p>
+          <h2>Your <em>story</em> box</h2>
+          <p class="rotate-hint">Drag to rotate</p>
+          <p id="face-hint" hidden></p>
+        </div>
+        <button type="button" id="key-button" aria-label="Insert and turn the brass key to enter the Story Box" title="Insert and turn the key"></button>
+        <div id="enter-controls">
+          <button class="gold primary" type="button" id="enter">Insert and turn the key <span aria-hidden="true">↗</span></button>
+          <button class="soft" type="button" id="direct">Go straight to writing</button>
+        </div>
+        <button id="face-link" type="button" hidden>How can I be useful?</button>
+        <div id="face-controls" hidden>
+          <button id="turn-box" type="button" class="gold primary">Turn the box <span aria-hidden="true">⟳</span></button>
+          <button id="replay" type="button" class="soft">Replay the entrance</button>
+        </div>
+        <button type="button" id="skip" class="scene-button" hidden>Skip animation</button>
+        <div id="interior" hidden>
+          <article class="writing-desk" id="desk">
+            <section id="opening">
+              <p class="inscription">Opening question</p>
+              <h2 id="question" tabindex="-1">How can I be useful?</h2>
+              <div class="field"><label for="challenge">Your current challenge</label>
+                <textarea id="challenge" name="Challenge" maxlength="500" rows="2"></textarea></div>
+              <div class="field"><label for="useful">How could this be useful to you?</label>
+                <textarea id="useful" name="Useful" maxlength="500" rows="2"></textarea></div>
+            </section>
+            <section id="models" hidden>
+              <p class="inscription">Question 1</p>
+              <h2 id="models-title" tabindex="-1">Role Models</h2>
+              <p class="prompt">Who did you admire when you were growing up?</p>
+              <nav id="portraits" aria-label="Choose a portrait"></nav>
+              <div id="portrait-fields"></div>
+            </section>
+            <button id="leave-room" type="button" class="gold primary">Return to the box <span aria-hidden="true">↗</span></button>
+            <p id="save-note">Use fictional entries in this preview.</p>
+          </article>
+        </div>
+      </section>
+      <noscript>Enable JavaScript to open the interactive Story Box.</noscript>
+    </section>
+    <div class="sr" role="status" aria-live="polite" id="announcer"></div>
+  </main>
+</body>
+</html>

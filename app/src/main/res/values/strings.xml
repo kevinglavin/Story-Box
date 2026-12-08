@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Story Box</string>
+    <string name="story_box_webview_description">FYiT Story Box interactive canvas and writing room</string>
+    <string name="story_box_load_error_title">Could not open Story Box</string>
+    <string name="story_box_load_error_retry">Try again</string>
+</resources>
